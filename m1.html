@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FD Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h2>FD Calculator</h2>
+
+        <div class="field">
+            <div class="field-header">
+                <span class="field-label">Interest Rate</span>
+                <span class="field-value" id="interestDisplay">7%</span>
+            </div>
+            <input type="range" id="interestRange" min="0" max="15" step="1" value="7">
+            <div class="range-ends"><span>0%</span><span>15%</span></div>
+        </div>
+
+        <div class="field">
+            <div class="field-header">
+                <span class="field-label">Principal Amount</span>
+                <span class="field-value" id="amountDisplay">₹50,000</span>
+            </div>
+            <input type="range" id="amountRange" min="5000" max="100000" step="1000" value="50000">
+            <div class="range-ends"><span>₹5,000</span><span>₹1,00,000</span></div>
+        </div>
+
+        <div class="field">
+            <div class="field-header">
+                <span class="field-label">Duration</span>
+                <span class="field-value" id="durationDisplay">1 Year</span>
+            </div>
+            <input type="range" id="durationRange" min="1" max="10" step="1" value="1">
+            <div class="range-ends"><span>1 Year</span><span>10 Years</span></div>
+        </div>
+
+        <button id="calcBtn" onclick="calculate()">Calculate</button>
+
+        <div class="results" id="results">
+            <div class="result-card">
+                <span class="result-label">Principal Amount</span>
+                <span class="result-value" id="rPrincipal">—</span>
+            </div>
+            <div class="result-card">
+                <span class="result-label">Interest Earned</span>
+                <span class="result-value" id="rInterest">—</span>
+            </div>
+            <div class="result-card highlight">
+                <span class="result-label">Maturity Amount</span>
+                <span class="result-value" id="rMaturity">—</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
